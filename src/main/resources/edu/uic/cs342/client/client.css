@@ -1,0 +1,157 @@
+.screen {
+    -fx-background-color: radial-gradient(center 50% 50%, radius 75%, #1f7a4d, #0b3d26);
+    -fx-padding: 18;
+    -fx-font-family: "Arial";
+}
+.screen .label {
+    -fx-text-fill: #f5f7f6;
+}
+.title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f5c542;
+}
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.stage-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f5c542;
+}
+.winnings-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #80e27e;
+}
+.status-text, .feedback-text {
+    -fx-font-size: 13px;
+}
+
+/* === TOP-LEFT SIGNAL STRENGTH INDICATOR === */
+.signal-badge {
+    -fx-min-width: 38;
+    -fx-min-height: 38;
+    -fx-max-width: 38;
+    -fx-max-height: 38;
+    -fx-background-radius: 19;
+    -fx-border-radius: 19;
+    -fx-border-color: rgba(255, 255, 255, 0.85);
+    -fx-border-width: 2;
+    -fx-alignment: CENTER;
+}
+.signal-disconnected {
+    -fx-background-color: #c62828;
+}
+.signal-connecting {
+    -fx-background-color: #ef6c00;
+}
+.signal-connected {
+    -fx-background-color: #2e7d32;
+}
+.signal-bars {
+    -fx-alignment: BOTTOM_CENTER;
+    -fx-spacing: 3;
+    -fx-padding: 0 0 2 0;
+}
+.signal-bar {
+    -fx-min-width: 5;
+    -fx-max-width: 5;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 1.5;
+}
+.signal-bar-dim {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+}
+.signal-bar-1 { -fx-min-height: 7;  -fx-max-height: 7; }
+.signal-bar-2 { -fx-min-height: 12; -fx-max-height: 12; }
+.signal-bar-3 { -fx-min-height: 17; -fx-max-height: 17; }
+
+/* === PANELS & CARDS === */
+.card-panel, .controls-panel, .dealer-box {
+    -fx-background-color: rgba(0, 0, 0, 0.28);
+    -fx-border-color: rgba(245, 197, 66, 0.45);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+}
+.card-slot {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #222222;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-min-width: 68;
+    -fx-min-height: 94;
+}
+.card-hidden {
+    -fx-background-color: linear-gradient(to bottom right, #8b1e1e, #5a1010);
+    -fx-border-color: #f5c542;
+}
+.screen .card-slot .card-text {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b1b1b;
+}
+.screen .card-slot .card-red {
+    -fx-text-fill: #c0392b;
+}
+.screen .card-hidden .card-back-text {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f5c542;
+}
+
+/* === BUTTONS & ERRORS === */
+.primary-button {
+    -fx-background-color: #f5c542;
+    -fx-text-fill: #111111;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18 8 18;
+    -fx-background-radius: 6;
+}
+.secondary-button {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #111111;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 6;
+}
+.danger-button {
+    -fx-background-color: #d32f2f;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18 8 18;
+    -fx-background-radius: 6;
+}
+.error-banner {
+    -fx-background-color: rgba(198, 40, 40, 0.9);
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 6;
+}
+
+/* === LOBBY SCREEN === */
+.lobby-name {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+.players-list {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+.players-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 10 6 10;
+}
+.players-list .list-cell:filled:hover {
+    -fx-background-color: rgba(245, 197, 66, 0.2);
+}

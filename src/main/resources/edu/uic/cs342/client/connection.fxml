@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="edu.uic.cs342.client.ConnectionController"
+            styleClass="screen">
+
+  <top>
+    <HBox alignment="CENTER_LEFT" spacing="10">
+      <StackPane fx:id="signalBadge" styleClass="signal-badge, signal-disconnected">
+        <HBox styleClass="signal-bars">
+          <Region fx:id="signalBar1" styleClass="signal-bar, signal-bar-1, signal-bar-dim"/>
+          <Region fx:id="signalBar2" styleClass="signal-bar, signal-bar-2, signal-bar-dim"/>
+          <Region fx:id="signalBar3" styleClass="signal-bar, signal-bar-3, signal-bar-dim"/>
+        </HBox>
+      </StackPane>
+      <Label fx:id="signalLabel" text="Offline" styleClass="subtitle"/>
+    </HBox>
+  </top>
+
+  <center>
+    <VBox alignment="CENTER" spacing="14">
+      <Label text="Three Card Poker" styleClass="title"/>
+      <Label text="Connect to a game server" styleClass="subtitle"/>
+
+      <GridPane hgap="10" vgap="10" maxWidth="380" alignment="CENTER" styleClass="card-panel">
+        <Label text="Server host:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="hostField" text="localhost" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Port:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="portField" text="5555" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Player name:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="playerNameField" promptText="Enter your name" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+      </GridPane>
+
+      <HBox alignment="CENTER" spacing="12">
+        <Button fx:id="connectButton" text="Connect" onAction="#handleConnect" styleClass="secondary-button"/>
+      </HBox>
+
+      <Label fx:id="statusLabel" text="Not connected" styleClass="status-text"/>
+      <Label fx:id="errorLabel" text="" visible="false" managed="false" wrapText="true" maxWidth="420" styleClass="error-banner"/>
+    </VBox>
+  </center>
+</BorderPane>
